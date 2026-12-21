@@ -24,6 +24,12 @@ fctf.fctOptions = {
     healing = "floatingCombatTextCombatHealing_v2"
 }
 
+-- Reverse lookup (CVar name -> option key) for constant-time access on CVAR_UPDATE
+fctf.fctOptionKeysByCVar = {}
+for key, cvar in pairs(fctf.fctOptions) do
+    fctf.fctOptionKeysByCVar[cvar] = key
+end
+
 local persistenceVariables = {
     rememberLastFctState = false,
     lastFctState = "1",

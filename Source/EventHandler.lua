@@ -33,11 +33,9 @@ function fctf.handleCVarUpdates(event, cvar, newValue)
     if event == "CVAR_UPDATE" and cvar == "enableFloatingCombatText" then
         fctf.interceptFctToggle(newValue)
     elseif event == "CVAR_UPDATE" and not fctf.suppressPreferenceSave then
-        for key, option in pairs(fctf.fctOptions) do
-            if option == cvar then
-                fctfPreferences[key] = newValue
-                break
-            end
+        local key = fctf.fctOptionKeysByCVar[cvar]
+        if key then
+            fctfPreferences[key] = newValue
         end
     end
 end
