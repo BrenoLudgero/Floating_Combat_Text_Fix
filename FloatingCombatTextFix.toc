@@ -1,4 +1,4 @@
-## Interface: 11509, 16001, 20506, 40402, 50504, 120105
+## Interface: 11509, 16001, 20506, 40402, 50504, 120107
 ## Version: @project-version@
 ## IconTexture: Interface/ICONS/Ability_MeleeDamage
 
