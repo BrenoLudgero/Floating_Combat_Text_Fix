@@ -17,11 +17,16 @@ fctf.fctOptions = {
     healerNames = "floatingCombatTextFriendlyHealers_v2",
     comboPoints = "floatingCombatTextComboPoints_v2",
     energyGains = "floatingCombatTextEnergyGains_v2",
+    energyGainsPeriod = "floatingCombatTextPeriodicEnergyGains_v2",
     honorGains = "floatingCombatTextHonorGains_v2",
     damage = "floatingCombatTextCombatDamage_v2",
     damagePeriod = "floatingCombatTextCombatLogPeriodicSpells_v2",
     damagePet = "floatingCombatTextPetMeleeDamage_v2",
-    healing = "floatingCombatTextCombatHealing_v2"
+    healing = "floatingCombatTextCombatHealing_v2",
+    shieldsSelf = "floatingCombatTextCombatHealingAbsorbSelf_v2",
+    shieldsTarget = "floatingCombatTextCombatHealingAbsorbTarget_v2",
+    effects = "floatingCombatTextSpellMechanics_v2",
+    effectsOthers = "floatingCombatTextSpellMechanicsOther_v2",
 }
 
 -- Reverse lookup (CVar name -> option key) for constant-time access on CVAR_UPDATE
